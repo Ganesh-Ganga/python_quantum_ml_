@@ -1,0 +1,30 @@
+# Dataset archives
+*.zip
+
+# Dataset folders
+image_dataset/
+dataset/
+datasets/
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment/API keys
+.env
+
+# Large ML/model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Generated outputs
+outputs/
+results/
